@@ -7,8 +7,8 @@
 
 # API
 ToDo
-/api
---/format [wm = wikimedia; txt = [vers] text \n]
------/buch
--------/vers
----------/versende (optional. Wenn NONE => versende=vers)
+> /api
+> --/format [wm = wikimedia; txt = [vers] text \n]
+> -----/buch
+> -------/vers
+> ---------/versende (optional. Wenn NONE => versende=vers)
